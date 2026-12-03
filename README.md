@@ -24,6 +24,11 @@ The system uses object-oriented programming
 
 The child classes show inheritance and method overriding
 
+## Technologies Used
+- Python 3
+- CSV for storing equipment records
+- unittest for automated testing
+
 ## Files
 - 'main.py' - Runs the menu and handles user interaction
 - 'equipment.py' - Contains the equipment classes
@@ -36,10 +41,10 @@ The child classes show inheritance and method overriding
 2. Open the terminal
 3. Run:
 
-       'python3 main.py'
+       python3 main.py
 
 ## Testing 
 The system was tested using manual test cases and python unit tests
 
 ## Author
-Asante Esther Haangala
+Asante Wood
