@@ -1,9 +1,45 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\paperw11900\paperh16840\margl1440\margr1440\vieww27960\viewh17620\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+# Lab Equipment Loan Management System
 
-\f0\fs24 \cf0 I picked option B for my project due Sunday\
-}
+## Project Overview
+The Lab Equipment Loan Management System is a python-based application for managing laboratory equipment loans. 
+It allows users to add, view, search and update equipment records, as well as borrow and return equipment, and track overdue loans.  
+
+## Features
+- Add new laboratory equipment
+- view all available equipment records
+- search for equipment 
+- update equipment information
+- borror and return equipment 
+- view overdue loans
+- save and load equipment records using a CSV file
+- Handle invalid user input
+
+## Classes
+The system uses object-oriented programming
+
+- Equipment: Parent class
+- Laptop: Child class
+- ArduinoKit: Child class
+- Mouse: Child class
+
+The child classes show inheritance and method overriding
+
+## Files
+- 'main.py' - Runs the menu and handles user interaction
+- 'equipment.py' - Contains the equipment classes
+- 'loan_manager.py' - Manages equipment records and loans
+- 'equipment_data.csv' - Stores equipment data
+- 'test_equipment.py' - Contains automated unit tests
+
+## How to Run
+1. Open the project folder in VS Code
+2. Open the terminal
+3. Run:
+
+       'python3 main.py'
+
+## Testing 
+The system was tested using manual test cases and python unit tests
+
+## Author
+Asante Esther Haangala
